@@ -1,4 +1,325 @@
 {
-  "items": [],
-  "last_updated_utc": "2026-11-29T06:29:39.576418+00:00"
+  "items": [
+    {
+      "title": "Indian recyclers seek zero import duty on aluminum scrap amid EU export curbs - Mining.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUVBTN3M3UnRKaHVtY3hzN25fVWFMYkFWTFZOVkVKRzM2SmdrcW1QMXZVNk9iRV9jeksydVA4T1dOZVVKbUMzTEFXSVhRLWVhQk1VVkdseElFcTMydmVSTGhfV19OTEk2dEdWdUtYVWluYUk3MkxSSmFCajM4dzEyWUxBekNrLTYzZENESEQ4aGV2ajBVM2NZNGhfcGtwLUdWaE4yX3dLaXc?oc=5",
+      "date": "2026-11-29T18:57:27+00:00",
+      "category": "INDUSTRY",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "North Carolina households face 9.5% rate hike as tech firms' clean energy option stays in limbo - The Cool Down",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNekMzWEo1cEFzTGJXOHgyY3FJc1RmcGNoOG1CRktfc2RMcl9GQnhlbFJsTTg1d21BMVpzMG1zeUlGUnlja0ZxZmlkVzdsU3pDMzBHWm1mRTFMQjZBbTB5MFQzY1oybTAwSVY4QWl0bmtMX1lTVThjUk9kVWllOGp6bFIxRQ?oc=5",
+      "date": "2026-11-29T17:11:00+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Premier Energies acquires 10% stake in RCT Space for solar tech - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU2pIcGdVTW9Ra2h6bkxIbkZUSkhRMDVLb0sxNEw1MU5rc2hPWnBMUFFhX2NJeGpkT2piSndaQzBpNUxiVmhSWXFhR1JLR3A0cnBialE4OHF0cjg5V1ZoeFVVTW1fRmg1N1QwSzZvLVdxOVJjMDlZZzZLSU5vNVhKQ0g1a3NGVk1MYmhBNHM4S0tWUzI1clZhS0ROS3FEV25SOVQ2b0FaYjh3cmdtcEVOQlV3?oc=5",
+      "date": "2026-11-29T15:39:46+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "MRAI Seeks Zero Duty on Aluminium Scrap Imports in Budget 2027-28 - Autocar Professional",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQemM4UUl5anQ3UWV0dllEazlud1k0WnpnT2lpazBqcDB0WjduN1B6TlNWcXFKM2dJbXgza0ZrWWFQUFgybVJsb3M4WkUybHppa3lDYmFSblBsejdWbzdqUnoxTndYUWxpY2FnQl9XTTNsOU5pRkV5Nk9CYjNyclBGYzc2RDViZG5WM2tRMkRZSHdmOXd5TFBuZnFsY0piRFpycThBVGpiU0JJMEVwZUHSAa4BQVVfeXFMUHpjOFFJeWp0N1FldHZZRGs5bndZNFp6Z09paWswanAwdFo3bjdQek5TVnFxSjNnSW14M2tGa1lhUFBYMm1SbG9zOFpFMmx6aWt5Q2JhUm5QbHo3Vm83alJ6MU53WFFsaWNhZ0JfV00zbDlOaUZFeTZPQmIzcnJQRmM3NkQ1YmRuVjNrUTJEWUh3Zjl3eUxQbmZxbGNKYkRacnE4QVRqYlNCSTBFcGVB?oc=5",
+      "date": "2026-11-29T13:01:51+00:00",
+      "category": "INDUSTRY",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Opinion | There's a Right and a Wrong Way to Build Out Renewable Energy - Common Dreams",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLRUR5RjgzX3Q3SUVjaGYxVWZUSXhJZTZ5Vk8xTVJ4clUzbHJmMl96aGY0UlQ2aHJRcDdaTFNKeDBfVmpuY0VheVhQZ2I3ZDN6Zld0RmJVRXlhNGNpX253aVdPU050NVc2V1Y3alVlUUE?oc=5",
+      "date": "2026-11-29T12:00:45+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Supporters of battery energy storage systems tout environmental benefits - cnhinews.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHlQWG92aWRCSjk0akFYMkRKM0VlOVRxazJ1c052TFZIQlhtSGxvcF9ZREpPNUUzdUs2ejZHcmFBbTZWQUt6RW1vTk1qQUxzMjhRdnhPMjJJX2VVMVlmbjI0bmtfbl9EallaWGV0Q0s3V08tVkxqZXU5TUVDcTZ5SWJGZkVmZHNUUFdVLXgyLVptdTJsdGViWEc4d3J3bEk?oc=5",
+      "date": "2026-11-29T11:55:00+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Long-Duration Energy Storage: Technologies, Testing & Grid Roles - CASRAI",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZNEhxTGt5M0RJQWlwcm95MlVIYmYtLWtZaFBOSnRPSUVlVnRFeDQ2YU1QTEFIQkJveGtJQi1lTFhONkRaNXBPX3N2TExEZTdZclV4a01EYkU4aFlqbEJLdGYtaE8?oc=5",
+      "date": "2026-11-29T11:30:00+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "ONGC Holds Medical Camp for Koli Community in Alibaug under CSR - PSU Connect",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkpOVWllS2lTbmV6SzU3VENveWdkeHZLSTZvN0dfQ3pOa2RVUGNuNjhJNWlYUm5FZnZvRHdkNnplb2lPYno3YlBzcmdMclAyYlZMSi1YUlhkOVpwVkNSRHNKUmxnSUVfWk9BNkVScFIzaV9IMkR3cVYtZUZDVkxtcTYxdHk4MUlUYW5mWXEtdUEtcXZtY1lmSk02Zi05eFRKaGJXM18xZjItZFdHc1BqSjctMERxa3dueFBhQTlB?oc=5",
+      "date": "2026-11-29T11:00:00+00:00",
+      "category": "PSU",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "NALCO CMD Reviews 5th Stream Alumina Refinery Expansion in Koraput - PSU Connect",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOUU0ZlZuU1pLSzl6di1aWTROc1BmYzd4UTFwM0pPQkZOcWlETmlVMWF0dW82dnlxdE1hVzZkdU9tNmYxX05nYzdISkY1MmVUNURBM28zVUxJWUZaZ0FmMFBZWEpIRVQyMk4yMHFIaUhJa3hrSTlndkQ5Qzg1eWdBXzBvQzdZRjRQcjhPa214MmtJcHJuc3M1aTJBcU15QnVSM05J?oc=5",
+      "date": "2026-11-29T10:57:00+00:00",
+      "category": "PSU",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "ONGC Receives ₹12.43 Lakh Fine Each from BSE and NSE Over Board Composition Issues - PSU Connect",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZV8tTXhzNVVnWVRtR01INVl4enNvbzQyUjZoaHk4aEloQWtZTzZGd3huQmNDdzhGTnh3bUtuN1h0OHZUVlZxZ251aFJPOFRfMHNXelh6RGNaR0NnMGp5RGJsRFZHVEFQMzdKY3cwN3BrM05DVHg2TkRhQWp3bUpJa3k0azZ2LXQzNnlPMXBNbFM5SVgySk4wXzVESGhWVUpFRUIwTW16YzkyZUNVNmpBSGhpbU9rMmc?oc=5",
+      "date": "2026-11-29T10:54:00+00:00",
+      "category": "PSU",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Grid Deficits Restrict Philippine Clean Energy Transition Despite Rapid Capital Inflows - Bioengineer.org",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRnFvTFRIUHRScy1Qa0h0cjdjWDhPMUJnZC1XMGVwVV9wcjhaYW5tZUxjZG9SYWZ1RXdMNWdsWExsOGdzNlRFc3BtTFFYcWkzaGtfZ2syNEY4OUE2SjBCZGhoc0hPMlY4ejYtUUlWLVI4NnBIVzMtS3dvVTRHV21yb2cwekx1am1XTEdYVFd0SlpsdWtxMjlvMXBwUDRrTEtGTmxvbXVkNjctRjlUSjRneWR3?oc=5",
+      "date": "2026-11-29T10:33:51+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "BT Exclusive: India-EU FTA to open opportunities for Finnish firms in telecom, space and mining, says Finland envoy - Business Today",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNS25PSjlMX3BvN0x1VTRPMGdJUHdzNDVSQ19MbXNyX1R3RnFQc09WRzZMbl9FT0FXNFRnVWpTc2tzVWprdG1GY2pLRFpQV2RaNUttNkhocjA3cXhKLTViNklKbXQ1NmVsb3VjOHg4S0FNVTRnZndoYlBhZ1NBWHRRcjFDRHhMd2ZqOWE4dEJZNy1YMXNYTTNzQ2lsNHlVVEVacFlaZlc1QnViSGpnemdINUQ1YlpucGZ2V1kyX1lmSHZ4Wmotc1Y5aDlwcGk5R3l1NXlfeklHckp1MmZIbVF1YXdObzlySE1qN1pJTVVuVllDUE9Pek1LbEFLZ3VxSE5a0gGGAkFVX3lxTE1rRU9BMUNtb3lEM2tQMFI4enM3X3ZJQkRpLUc3WC1tWmpvY1pzZHVhRXZzdUE2RTFORUFJNG1MTTAwVTh0RnRYUTlnSFQ3REl1NUwtVGd6MmJVeG1mdXdxNm5yUk9xN1l1ZXVtZHVsTDdPWkhobU1nWFRNQW5Nei1yX1VPT2Rjb1owdm5OTjdVODA0RGNWa1U0aWM3ZFI0d0FiaDY2dm9DTmlJNmtGWktISEUyTjdiaEFLTndpaXk3Mk9QZWNIa29Rel9uNXdDQm9YVU5SOUIycDRWbklrazRBdGxZYjdjbGJUY1BidTZmM194MUd3TTVoUUtoR1pzdDZOX1JjSVE?oc=5",
+      "date": "2026-11-29T08:45:43+00:00",
+      "category": "INDUSTRY",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Opinion | Why tech giants should respond to Cop31 call for greener AI - South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXzVpZThaX1UyVzVmcWItN1FUdzljbEJaZ1lua0tadS1DS05IeHh0U3d6YWNmbDZGYmZlcTZocUNvcUZoeEJSVlpmcXhzT183Wm1Sck1aakJaOW5mM3VKVG1ab3F6VHcyMktnNHI1WUU0WWdmaHBfMUM5MDRaZmVHa05ISXNWNy16R0wxQ1MxSV9Na011WGxNa2FiX0EtSjBnV1NOR2RKU3R1QXZMVGdCcdIBsAFBVV95cUxQZjRZcVdFdkpxVXJoZ2tkNDhLOGVsNFZnRnFleUFmR21scGhRMlFXTGpUXy0tYk8yeDhadFNnbWQ0WWhiQ0Y5UmFCMDlPMUpoU0V6OEt1SW02M1VpOTl5TVV5dlNWcHE5MXhSUmlSaHpwNlphUmY1NHVKNzNPY0lZMl90Z3pEcWE3Tk5Ua25xbFdoWmxfOEZOMHpYNDhIbHFhcEpfR2VmMzJPdjBBX0xsUA?oc=5",
+      "date": "2026-11-29T08:30:09+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "PESB recommends Neeraj Sharma for NTPC Director (Finance) post - Indian PSU",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45bGFlR1BLZW9CTlB0VjNFS19BbWpsYzd6TC13OV93Q0kxU3NwZ2l1ZzYwTlZYQW85N1ZQVVR2aWRSaTdqdjFEV3Z1aEgwT3ZJLWxLQ2d1UjFvZmRodnFsVm1YeWZ6Z1FCTnMyMkRZYnZDRmc4ejY5MjBqY0d2TVE?oc=5",
+      "date": "2026-11-29T05:02:11+00:00",
+      "category": "PSU",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "The problem of surplus renewable electricity at noon, tense supply in the late afternoon - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQTZyS19jNkpfTjQ5dnlRRXdvbV9QanRqYXB1RHdpel9RUzVmWUJJc0J6WWJ5VEZuM1h6bV84c1VFMThTc1NRcTBCaE9jZFc2TzFJNUF2U3YxNThCQzBzeTRSWkd1NE40R0diR25wQVF1TnpZUHZUcHNQbmVyTERyWjNqSXlZbWxZeUxLSXNRU0RoYU5oNWloSlZLVXMxemV0RGIyRldKSHBiZE9NYVRNN0xZdW5LZGVhZW9Ucm91cTA?oc=5",
+      "date": "2026-11-29T03:51:14+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Ammonia Safety: Odisha Trains 57 Industry Staff to Prevent Plant Accidents - Industry Odisha",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS2dzd1BlMm1DVW5rVVRNSFJPdVMyWkFyN0paMHgxNXVsekFyYVdsX2JPVXJXWDJuZ0NvQVVLaEpjSUkyWUF6TnRTR1RrTXdzX0dsNlJEcndWQVRNU2ZhbzF0RDBqLXA3VXE4MWhQMDhzYngwNERrbjFNai1xQVlDVmpoQ29zc3NKaGRFNVRGRVdzVnJ0eWxJM0I0RmYtNU1MQ1pzb1hpaUh2NnM0NHJUVjRlZw?oc=5",
+      "date": "2026-11-29T00:00:05+00:00",
+      "category": "SAFETY",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Africa’s AI ambitions create a new energy test for the continent - Green Building Africa",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTZ6VklJdE5GVmVNb2tGRkJsTzllZzhfWXNsMVRmVVhPaUMxN0duTktEOVZWSjFxaFZJdS1PY184OHNkVDZCX1NRU2Z5ZGlibjlrS2hGei1pV0RrLWxTeXRJRURLa2dhb2RweWQ3RkVZRm5CbWFzZ3ZrLXJJdXdWZVdySHdId2VXclFWVVg1czNKd1lyU2EzU2xkbjdFLUEtcndLYQ?oc=5",
+      "date": "2026-11-28T23:49:20+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Charting clean energy partnership opportunities for Indonesia, S Korea - ANTARA News Mataram",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONEpaMDBQMVM3RWJKOTl6ZWZBdjk0c0xmcUI2MFVqNVR6S211YUF5OXB1LWRYT3c1YTREM2VDUXlmV1hFbnJRTjEzblBrV2JSeGtyLW5wd2dFeDNCTS04VjJlYzJ3ODlWOG9zVnhmcGpGb1A3bGpuUnBEamFkVUJJeHBhMzNOTDlOYUwtUFg2dVpPMms3ckFCMDFUMUQ4bklUNWpfVmowcE9wME1lQkhkbmI2RHc?oc=5",
+      "date": "2026-11-28T23:49:13+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Benin Secures €30 Million Financing for Four Solar Plants with 62 MWp Combined Capacity - Spherical Insights",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHUtZW1aNktydWFmLS1vbHdZa1ZjZE94YTVTRlFwVzgtZGoyUzBGVFFfY3g4a2NPY3FlY0JrUXVmU29vZ25HVXpWaGppLWk0UjZHd2VoMGxlTXlXVG82NlhYS3hYQVJLNVlaS3AzeDJoRW5CWExzQzRJa0dEOWVkdFFoQWxiRVNXNmdfTkRoNjZtcDYySDRWWFJpX1psR2dYRXRwSmhqc2RxQ3lveW9rNnczVWRxZTJIaUVWcFZBbUFjWWc?oc=5",
+      "date": "2026-11-28T19:05:30+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "India could help expand Moldova's energy and tech sectors - Radio Moldova",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1hkczlvM251UTV3dkhUYjFsOGduVWo3ZWxCcmdOa0lrTmJZdFJWZUVkLUI2RmRnSDlHUzVzTWpCZjFjSE5PQ2h3Y3lKcnAzMG5QQjJieFp1c1d5RkI2R254QjhyRUcwRHpwRk5pMzNEUk1MclRFakxEZjZhMmJLWEhUWi1ReVBkbjVjUE5RWHVvckk?oc=5",
+      "date": "2026-11-28T18:02:20+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Moroccan-Japanese talks explore partnership prospects in energy sector - Middle East Online",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdGVFLVJUMm9WZHpDc2F5M2R5S1pQbzRnWFN4akhhLVVMRW1mam9uVG5ZV0RkbVQyQkh0S1VGY0RiVVFjdnpCTjIyNWhvZnpPMC1hTmpiMjN6MWZId0Q5UXFBa21XRGxiQnJJUVEwUUZvdWJ1NTJiVElGc3ZsV0g0UVh3REh4dXN4VVZXVEJWNXdfN1dMMVFpNUlNdURibTVrOGRV?oc=5",
+      "date": "2026-11-28T17:37:43+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Charting clean energy partnership opportunities for Indonesia, S Korea - ANTARA News",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWWlsd2xqNzl5RFp2RE9iUV96NkVZc3B2NWszOGhSMmdGUHMtd2lKT3dGU1JlYTBxRldlejNBelR5Y3VDRHZIX25ldHQ2NEFCR2NVeFBweWUtaS1Ud3hKZXlXSDJ6cU1LMFFKZDdCWjF4YTQ0bXhSejl4U1FjTmFwVjFHbTZDdk9wMExFT3JaakI0TkZBQzJTcFp4VTZQSmx5ZGxnMUg0NXJ4TjTSAbABQVVfeXFMTVRLRU9yNzBHN2N1SDV5RWlhNXJMU1BWWUpuQThENGtEVERFSlM0ekF4TzdOb1RHaUV5U29ZY25QeEtERnFVaENDV2VJWk8yZXo3cjhZTHl1VHhkb1c3STJsR0s1Y2VTQ09zRjM3bmc2ejF2dm91TFg0d0ZtTl84bnlMdlJUUmVWYkhGeVppNkFDLVZIOFFGcmFaZGt4dk5RWHFvTGRGazJZWmh3Wlh3M1g?oc=5",
+      "date": "2026-11-28T17:21:46+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "ONGC Appoints Bhaskar Chowdary Nettem as Key Managerial Personnel, Effective November 28 - Indian Masterminds",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdDAtWXozQk80aDdNUGZUc19CWkVFdEg4NGo1djJmNnlzNDZuV0UwY0xFZ251aC1mdlFMLXk4Zlc1UjVVX2RXODNuUkhGajdtM2wyMXN0N2VNSl9SZXppM3hNYWdZRkZkZDNWVC1jY1BUZUxMc1lBNHNoY0ZCbVFCcGZVSl9jX0w3ME85WVpmcENmTHVvVmFhRURiVzViZUxLNjV2M3l3cGc?oc=5",
+      "date": "2026-11-28T15:34:03+00:00",
+      "category": "PSU",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "NEERAJ SHARMA RECOMMENDED FOR DIRECTOR FINANCE NTPC - IndianMandarins",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYjRMTFE1TUZKaG5URXZrc2UyTHF3UTA1cHJVRVo5c2pKTENKdG9XeXJkRTBtR0tuYmJ6bWJEXzl6WHRsb2dfdm5tZmIwUUw5ODZpRURINlIzZUQ4c1JibTVTUDBmMGtYYUk2bVFYNnF1SnhPTWRSUUV0R29BRjJSQVlySWQxTDdhc2VzR0ZqQ2NNdjd3dk5WdkRB?oc=5",
+      "date": "2026-11-28T15:24:53+00:00",
+      "category": "PSU",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "India's Energy Security Is Becoming A Question Of Value-Chain Sovereignty - BW Businessworld",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWkNMNVdBb2h3Z3pQQko5R3VleExGcFYxekZRT3dTYmRtM2VZV1Z5SWFpS0x5TEx6c3VMeS1pMFZGTnc5dFpYMTYzSzBhdXk5U3JXVTFyUFhHRnF4eEplb0U4NVBiZ0JDbk5QdTFpcUZpd3FlUUlPZ1ZFSkdoU0xzTEtZZGpEcjJybUQ1bWpMbGQyR0NuYmpQdm02X0p2dS1sMnJwZjllbkszWWdYT1FkbXR3ZWZRZ09z?oc=5",
+      "date": "2026-11-28T13:35:19+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "NTPC Tapovan Vishnugad Hydro Power Project Conducts State-Level Flash Flood Mock Drill; 22 Workers Rescued - PSU Connect",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZVp1TEItdXFLeUlWTGlPQWZ6LUZVc0VobTZGYm1uY1Q3bkdBU180elN4MWRrZDVsRjVVTlY5bU1ibnRJNG1wUEgybks2bDhUd18ycWJyWWo2MHdFcnF0R0ZILTd6REFXV1RhcmdabHdIVTBPZnptNGhGTVJUaVJwbzdXQ3lscXlrVEJyWUxvZ191LVgwXzQ1b0dsekFCU0hrdUFuZGpoTi1GdlVQYVM4TUo4SjhMYXFDZDNvVlln?oc=5",
+      "date": "2026-11-28T13:02:00+00:00",
+      "category": "PSU",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "AI Power Boom Revives Natural Gas as Infrastructure Bet - EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc0tSMm96OW5sMFBibjFHdFdKWTlJRzQtdE5seGFtNmFhaWUtNS1Tc1J2ZHVZVU5NZC1KbGsydk81WEVMUDQyejZwdjVtTEpjdWhQcENqZURlcTFYT09mZjdiMUo0aWJJQmdFRi1nM3JkR2t6VFRIX25OWVVCR210Qjd0YWNER19fNDlERUVEcw?oc=5",
+      "date": "2026-11-28T12:53:16+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Neeraj Sharma named Dir (Fin) of NTPC Ltd - Whispers in the Corridors",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdnJKeEZjNnplWENpZnhNcjNRSndJbHVTY3dFOHZNZ2p6ZUV6UlFlbnEtVWlVUkMyNWxReC13R05IV1BfUG5oODBkcm54VnNlMVdnMG5GRU5OZ011N2dRYVcxb091MXRzcWYwNlNoeDlVaU02ZFFJMmY4VUVhb3BHNkY3NWdwZw?oc=5",
+      "date": "2026-11-28T12:18:11+00:00",
+      "category": "PSU",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "NTPC Awards EPC Contracts for 3,300 MWh Battery Energy Storage Project at Khavda Solar Plant in Gujarat - Indian Masterminds",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeUhzaWJZM3cwWWxXUnBFUENEZWxpRVhpVjVEaGNIWmtadjVLRlRoVk1ESFU3TW1FYmFFTmZ1cXVDWGM0aTBuanQ3T0JJeWtfRjRsbm5SV3Y3OV9NckNyaVFiZ2VEaHFRZDNhSU5kTzdKNWJheWdhbDM0VEpmTXBic05oelk5LXBSU0F0cF9raS1ZMFRtV3llVDF1M2dzVXNiNFFIYw?oc=5",
+      "date": "2026-11-28T12:01:18+00:00",
+      "category": "PSU",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Supreme Court Defers ONGC Case Against Subrata Debbarma, Next Hearing on January 5, 2027 - PSU Connect",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd005OThuelFQYXE4eWNHZWZRaTBKN1Z6dGZCWEc1R01kc0twSHlUV1V5MU1lVkF5U21BbmRja0pycnBiMHNxU0FtOTVPQ1VRS05Kcm5NOEt1UGlsTndiT2xoM3ljbW9DV19uTktKS0l2T0VHRzFta2w3MTh4Y1RfbHFZNjlJekNCLVFiQmQ2MHMtdHpRcVNSS1IwbTB0ZWJjVWw1cWw1NVhzMUJjUzd6TUtvYXJtZ3ZVVExmMUJFLTVkWVZD?oc=5",
+      "date": "2026-11-28T10:49:00+00:00",
+      "category": "PSU",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "The MMDR amendment reopened India’s mineral tax debate - The Avenue Mail",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOREhhaXlOVDN0eFN1Y2JfZXExV18tbFJJckNKYWJSc0VSYWRoRmhnbzloSk1KME5UNkJwcW9xWFpIWFRDOEJaTHhGVzRsWjU3Z3hvcE5pcXQyRkhLOGxmbW1HWm9TQWJjWVNpQ051dXVYeXZ6aUVMbFZRcWljdzJobFEtT0NQSWJPYkJzRjVvRlVRY3BZTzFNeTVZMXVMQ0QtY2M4OElwX083UEtucDRGVWw4ckR6SFlVeTExdXpTbDIyZw?oc=5",
+      "date": "2026-11-28T10:06:24+00:00",
+      "category": "INDUSTRY",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "MRAI Seeks Zero Import Duty on Aluminium Scrap - Machine Maker",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYW1Yc09pU015aURHZDA4UGhBSmpZZExOaXNXUlhOSFY4VEt0aGp0eC1UaUxWbXJiZHRHMExSYU9FdEs0Q1I4RW5Id0l2SDZPTXMwdWZSbU0xR2wyS2dicFpEclgydlJaOFRyM0NkckNBa2JwWHBhdnBRRTFhQnN6WXRmVWtsYk0?oc=5",
+      "date": "2026-11-28T09:20:35+00:00",
+      "category": "INDUSTRY",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "MRAI seeks 0% import duty on aluminium scrap ahead of Budget 2027-28 - Manufacturing Today India",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWROcmpHcWFiWVlabl9NU1B6bm5ReWFZVmhYc2xIYUVMX0tXRDJITUgtSVNvaHhMSDBBbEp1VTg2cTM2ZnNZcWxZcFNyVW1HclJHaGs4NkJDZWVIMzdWa1pCQ1U2RzJGY08wblZTeENNRWYwTzlrNEJibUl1R0czYzNmX2tCbV9fZHJWSmwxZ3pWRTZTY1RPZEMtajN6M1Q0d2cxN1hJYTI3bGM?oc=5",
+      "date": "2026-11-28T08:46:52+00:00",
+      "category": "INDUSTRY",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "AL Circle Analysis: How US scrap, EU carbon rules, Indian duties drive aluminium industry - AL Circle",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQ2h1dmRkd2RNYklXY1JVSXo4MVU1VnRYdUtZR1lnOUt0aXF3RzNNMGZNeVN1MWdwQkVMX2d6aGd3ZWhmaG02MzRmT2NyT2pEZ0dGVUxJRXo1MFhCYUIxNXUwenhNV1FHSFo0YThxSG1xUXc5bXdMZkNFdFl3QjNnUjJnSm1jaHRwT0xNVzVZZVhiakMzNnc2RzNvRHo4eGVaX0RGSlBXNnBWYWZ0em5LczQySzBUSjJWU3ZQbDlYNUk?oc=5",
+      "date": "2026-11-28T08:24:18+00:00",
+      "category": "INDUSTRY",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "ADB Approves $500 Million for Indonesia’s Second Phase of Sustainable Energy Transition Programme - SolarQuarter",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOU082ZjA5RFh1MzN3djlKdVlnWVJFTTM5dTZRWnhkVWVsVFdFVW5UUjV2cHB1a1hfZllVb2JubUE4MGpMcjBVR1VjUjJtdkEyVDVrNVhOSkd6S0UyaEw0cnFCOGd6Q05zR0VOR0hITWMyWDU1UnlxYWtjXzE3Nnl4d1hoOEJ2Wnh3SDZQSTBRMEw1QVE3TGlaM19XWlBsWHJBY1A5UUNMaG11Tk14anZ5aGx3cTYtWVNjcDhKMXR2UmhJaXcyXzRaUU55eFQ?oc=5",
+      "date": "2026-11-28T05:55:15+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "KENTECH Dreams of Becoming the 'Lifeblood' of Honam Mega-Projects, Prepares to Emerge as a World-Class Energy Engineering University [On-the-Scene Report] - 파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EeXhYbXpoQTRMcFVMc2x1bVAzZ01OczlJcko2alNVZDE4NzR6X3FoMXctVmFCay00QTFmM1EzQjd2Mk9kR1Y4ZFNaV0VHV1luakxaN1JGajk?oc=5",
+      "date": "2026-11-28T05:00:00+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Empowering Rural Communities Through Collaborative Energy Infrastructure and Resource Planning - AZoCleantech",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NUmZZLWszd05BWXBHaF9Ka2YzeWVMRVRtYUhYMGxUZW5yaUxWMXU4MVFLTktfTXpiRThVbVl3ZVpTTlRlWlltX3lndG5RMEx5U2hGVFk4VVJPcU03TS1kTg?oc=5",
+      "date": "2026-11-28T04:29:00+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "Can Hyderabad become AI hub without becoming energy hub? - Telangana Today",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORlBGNE1XUXFPalM4bmZjTFBWbmdLQU5lbWhPVWhCMUJZRVJwenBtT21Ha3ZrcGxFbm1QSnNZMURtSTVzaWM4UzA5LUVXa1VoWHRTOFlVcU5Fbkg0c0dJQlFneU9pUzZ2XzdjOXFRUldYaGNVT3RUckJxaGtOdWdnYVZtWUJNS2dGQ2c?oc=5",
+      "date": "2026-11-28T03:30:01+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "India’s clean energy goals face new test in US trade deal - Climate Home News",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZFJNdkx0NXlxWTdNYTNIY0VjQklKbVdNY0lHS3ktMGk1MTRLQXJLVEQ3U3g1QmpJaGkzZVlaSEs5UmxNWjFOWW05Ny1ScGgtMlN0RE12bUxfeXZxVkdLMHliQ0ZRV3VIWVdET0E5QU5xQ0VOYWQ0NFdGYXI5eEEyT0psaUNzNkVBUHF0YjFwMU1iQ1NxTFdiZ1VSbUdwX2J2ZE5hRA?oc=5",
+      "date": "2026-11-28T01:44:06+00:00",
+      "category": "TECH",
+      "source": "Google News",
+      "source_type": "google"
+    },
+    {
+      "title": "NTPC Signs 25-Year PPA with Juniper Green Energy for 150 MW Wind-Solar Hybrid Power Project - Indian Masterminds",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUi1vaUNTTlRGRXF3b3pkaXdIcmN6ckdXYXY2WlVzV1JITUJ1SGJvZ2xYaDZFOEFkd19hRVp4dUNEZGpVZmpRSEhhU1YtYkdNd0o1ZmdPbm5VWXN3T2wxWFB3TWhQXzFaVFpZRFNyV0xnZ2xmQlljeUZpWmlRZjc2NHVvTmFvcTFkNm96ZjlZZm84WGlZZENnUzJlLXhEUQ?oc=5",
+      "date": "2026-11-28T01:26:04+00:00",
+      "category": "PSU",
+      "source": "Google News",
+      "source_type": "google"
+    }
+  ],
+  "last_updated_utc": "2026-11-29T20:09:05.408658+00:00"
 }
